@@ -1,0 +1,128 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8fafc;
+}
+
+.header {
+  background-color: #ffffffcc;
+  border-bottom: 1px solid #e2e8f0cc;
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 6px -1px #0000000d;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  text-decoration: none;
+  font-weight: 800;
+  color: var(--primary-color);
+  font-size: 22px;
+  letter-spacing: -0.5px;
+}
+
+.userSection {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  position: relative;
+}
+
+.userName {
+  font-weight: 600;
+  color: #334155;
+  font-size: 14px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  box-shadow: 0 4px 6px -1px #2563eb33;
+}
+
+.avatar:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 15px -3px #2563eb4d;
+}
+
+.dropdown {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 8px;
+  width: 220px;
+  z-index: 100;
+  box-shadow: 0 20px 25px -5px #0000001a;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  text-decoration: none;
+  color: #475569;
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+.menuItem:hover {
+  background-color: #f1f5f9;
+  color: var(--primary-color);
+}
+
+.icon {
+  font-size: 20px !important;
+  color: #64748b;
+}
+
+.menuItem:hover .icon {
+  color: var(--primary-color);
+}
+
+.main {
+  flex: 1;
+  padding: 30px 0;
+}
+
+.footer {
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 0;
+  text-align: center;
+  background-color: #ffffff;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .userName {
+    display: none;
+  }
+}
